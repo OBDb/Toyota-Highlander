@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RPM: 702.25
   response: 7E804410C0AF9
+- expected_values:
+    RPM: 763.25
+  response: 7E804410C0BED
