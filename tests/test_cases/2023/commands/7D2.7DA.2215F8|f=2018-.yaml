@@ -4,8 +4,8 @@ test_cases:
     HIGHLANDER_12V_T: 8.9
   response: 7DA056215F801E9
 - expected_values:
-    HIGHLANDER_12V_T: 9.9
-  response: 7DA056215F801F3
+    HIGHLANDER_12V_T: 10.9
+  response: 7DA056215F801FD
 - expected_values:
     HIGHLANDER_12V_T: 11.9
   response: 7DA056215F80207
