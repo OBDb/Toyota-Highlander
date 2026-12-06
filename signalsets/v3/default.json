@@ -379,7 +379,7 @@
   "signals": [
     {"id": "HIGHLANDER_ELECTRIC_WATER_PUMP", "path": "Engine", "fmt": { "len": 8, "max": 10200, "mul": 40, "unit": "rpm" }, "name": "Electric water pump"}
   ]},
-{ "hdr": "700", "rax": "708", "cmd": {"22": "2829"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "700", "rax": "708", "cmd": {"22": "2829"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
   "signals": [
     {"id": "HIGHLANDER_ELECTRIC_THERMOSTAT_DUTY_RATIO", "path": "Engine", "fmt": { "len": 8, "max": 100, "div": 2, "unit": "percent" }, "name": "Electric thermostat duty ratio"}
   ]},
@@ -789,11 +789,11 @@
   "signals": [
     {"id": "HIGHLANDER_REGULATOR_P", "path": "Engine", "fmt": { "len": 8, "max": 3294, "min": -456.68, "mul": 375105, "div": 25500, "add": -456.68, "unit": "kilopascal" }, "name": "Regulator pressure"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "AF"}, "freq": 5,
+{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "AF"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "HIGHLANDER_GLASS_T", "path": "Engine", "fmt": { "len": 16, "max": 621, "min": -557, "mul": 9, "div": 500, "add": -557.8, "unit": "fahrenheit" }, "name": "Glass temperature"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "B1"}, "freq": 1,
+{ "hdr": "7C4", "rax": "7CC", "cmd": {"21": "B1"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "HIGHLANDER_GLASS_HUMIDITY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Glass humidity"}
   ]},

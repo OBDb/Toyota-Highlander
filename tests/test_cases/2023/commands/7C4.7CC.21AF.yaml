@@ -1,0 +1,8 @@
+command_id: 7C4.7CC.21AF
+test_cases:
+- expected_values:
+    HIGHLANDER_GLASS_T: 47.684
+  response: 7CC0461AF8366
+- expected_values:
+    HIGHLANDER_GLASS_T: 48.044
+  response: 7CC0461AF837A

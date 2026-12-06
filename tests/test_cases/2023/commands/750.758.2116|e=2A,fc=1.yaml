@@ -1,6 +1,14 @@
 command_id: 750.758.2116|e=2A,fc=1
 test_cases:
 - expected_values:
+    HIGHLANDER_TT_FL: 8
+    HIGHLANDER_TT_FR: 8
+    HIGHLANDER_TT_RL: 8
+    HIGHLANDER_TT_RR: 8
+  response: |-
+    7582A10076116303030
+    7582A21300000000000
+- expected_values:
     HIGHLANDER_TT_FL: 12
     HIGHLANDER_TT_FR: 12
     HIGHLANDER_TT_RL: 10
@@ -14,14 +22,6 @@ test_cases:
   response: |-
     7582A1007611638FFFF
     7582A2138FF00000000
-- expected_values:
-    HIGHLANDER_TT_FL: 19
-    HIGHLANDER_TT_FR: 20
-    HIGHLANDER_TT_RL: 19
-    HIGHLANDER_TT_RR: 24
-  response: |-
-    7582A100761163B3C3B
-    7582A2140FF00000000
 - expected_values:
     HIGHLANDER_TT_FL: 25
     HIGHLANDER_TT_FR: 23
