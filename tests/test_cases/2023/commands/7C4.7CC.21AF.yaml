@@ -4,5 +4,8 @@ test_cases:
     HIGHLANDER_GLASS_T: 47.684
   response: 7CC0461AF8366
 - expected_values:
-    HIGHLANDER_GLASS_T: 48.044
-  response: 7CC0461AF837A
+    HIGHLANDER_GLASS_T: 50.204
+  response: 7CC0461AF83F2
+- expected_values:
+    HIGHLANDER_GLASS_T: 55.064
+  response: 7CC0461AF8500

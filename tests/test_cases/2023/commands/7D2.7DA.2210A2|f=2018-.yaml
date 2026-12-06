@@ -19,6 +19,12 @@ test_cases:
     7DA100C6210A27FEF7F
     7DA21CF04007FCE0400
 - expected_values:
+    HIGHLANDER_RM_TQ: 1.875
+    HIGHLANDER_RM_TQ_REQ: -13
+  response: |-
+    7DA100C6210A27FF380
+    7DA21120400800F0400
+- expected_values:
     HIGHLANDER_RM_TQ: 0
     HIGHLANDER_RM_TQ_REQ: -3
   response: |-
