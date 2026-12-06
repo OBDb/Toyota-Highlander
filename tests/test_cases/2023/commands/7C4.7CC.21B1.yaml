@@ -1,8 +1,11 @@
 command_id: 7C4.7CC.21B1
 test_cases:
 - expected_values:
+    HIGHLANDER_GLASS_HUMIDITY: 63.299
+  response: 7CC0461B1A20B
+- expected_values:
     HIGHLANDER_GLASS_HUMIDITY: 74.99962
   response: 7CC0461B1BFFF
 - expected_values:
-    HIGHLANDER_GLASS_HUMIDITY: 75.99908
-  response: 7CC0461B1C28E
+    HIGHLANDER_GLASS_HUMIDITY: 76.59876
+  response: 7CC0461B1C417
