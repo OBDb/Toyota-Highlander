@@ -35,3 +35,8 @@ test_cases:
   response: |-
     7DA100A62010233EF00
     7DA2140132201000000
+- expected_values:
+    HIGHLANDER_KEY_CYCLE: 13319
+  response: |-
+    7DA100A620102340700
+    7DA2106406201000000
