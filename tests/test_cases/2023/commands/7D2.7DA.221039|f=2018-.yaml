@@ -1,8 +1,8 @@
 command_id: 7D2.7DA.221039|f=2018-
 test_cases:
 - expected_values:
-    HIGHLANDER_FRONT_REAR_MOTOR_TQ: -28.84
-  response: 7DA0762103925C30F58
+    HIGHLANDER_FRONT_REAR_MOTOR_TQ: -28.861
+  response: 7DA0762103925C30F43
 - expected_values:
     HIGHLANDER_FRONT_REAR_MOTOR_TQ: -28.722
   response: 7DA07621039270A0FCE
