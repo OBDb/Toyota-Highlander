@@ -14,5 +14,5 @@ test_cases:
     7DA04621F5B90
     7D805616201544F
 - expected_values:
-    HIGHLANDER_SOC: 77.64706
-  response: 7DA04621F5BC6
+    HIGHLANDER_SOC: 78.43137
+  response: 7DA04621F5BC8
