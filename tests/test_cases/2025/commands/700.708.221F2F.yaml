@@ -4,5 +4,5 @@ test_cases:
     HIGHLANDER_FLI: 19.21569
   response: 70804621F2F31
 - expected_values:
-    HIGHLANDER_FLI: 76.07843
-  response: 70804621F2FC2
+    HIGHLANDER_FLI: 92.15686
+  response: 70804621F2FEB
