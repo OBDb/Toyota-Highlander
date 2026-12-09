@@ -48,3 +48,9 @@ test_cases:
   response: |-
     7081008621F77013C00
     7082100000000000000
+- expected_values:
+    HIGHLANDER_IAT_B1S1: 41
+    HIGHLANDER_IAT_B1S2: -40
+  response: |-
+    7081008621F77015100
+    7082100000000000000

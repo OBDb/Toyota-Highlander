@@ -1,6 +1,9 @@
 command_id: 700.708.2215F8
 test_cases:
 - expected_values:
+    HIGHLANDER_BAT_T_700: 17.9
+  response: 708056215F80243
+- expected_values:
     HIGHLANDER_BAT_T_700: 20.4
   response: 708056215F8025C
 - expected_values:

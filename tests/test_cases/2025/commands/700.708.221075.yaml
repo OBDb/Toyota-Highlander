@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     HIGHLANDER_IWP_SPEED: 36498
   response: '708056210758E92'
+- expected_values:
+    HIGHLANDER_IWP_SPEED: 36531
+  response: 708056210758EB3
