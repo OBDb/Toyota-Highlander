@@ -7,5 +7,5 @@ test_cases:
     HIGHLANDER_COMP_TGT_SPD: 2047
   response: 7CC04614A07FF
 - expected_values:
-    HIGHLANDER_COMP_TGT_SPD: 2992
-  response: 7CC04614A0BB0
+    HIGHLANDER_COMP_TGT_SPD: 3528
+  response: 7CC04614A0DC8

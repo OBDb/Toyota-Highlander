@@ -4,8 +4,5 @@ test_cases:
     HIGHLANDER_COMP_SPD: 0
   response: 7CC0461490000
 - expected_values:
-    HIGHLANDER_COMP_SPD: 3068
-  response: 7CC0461490BFC
-- expected_values:
-    HIGHLANDER_COMP_SPD: 3149
-  response: 7CC0461490C4D
+    HIGHLANDER_COMP_SPD: 3581
+  response: 7CC0461490DFD
