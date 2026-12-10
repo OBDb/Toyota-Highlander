@@ -7,5 +7,5 @@ test_cases:
     HIGHLANDER_TF1_PAN: 89.375
   response: '7090562162747E0'
 - expected_values:
-    HIGHLANDER_TF1_PAN: 188.375
-  response: 709056216277EE0
+    HIGHLANDER_TF1_PAN: 198.5
+  response: '709056216278480'
