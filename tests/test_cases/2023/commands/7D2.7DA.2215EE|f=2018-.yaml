@@ -7,8 +7,8 @@ test_cases:
     HIGHLANDER_12V_V_V2: 12.5917
   response: 7DA056215EE2800
 - expected_values:
-    HIGHLANDER_12V_V_V2: 14.1641
-  response: 7DA056215EE2DFE
+    HIGHLANDER_12V_V_V2: 12.5917
+  response: 7DA056215EE28FE
 - expected_values:
     HIGHLANDER_12V_V_V2: 14.79306
   response: 7DA056215EE2F02
