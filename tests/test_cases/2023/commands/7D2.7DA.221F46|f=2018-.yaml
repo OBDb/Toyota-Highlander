@@ -4,8 +4,8 @@ test_cases:
     HIGHLANDER_AAT_7D2: null
   response: 7DA04621F4600
 - expected_values:
-    HIGHLANDER_AAT_7D2: 8
-  response: 7DA04621F4630
+    HIGHLANDER_AAT_7D2: 7
+  response: 7DA04621F462F
 - expected_values:
     HIGHLANDER_AAT_7D2: 37
   response: 7DA04621F464D
