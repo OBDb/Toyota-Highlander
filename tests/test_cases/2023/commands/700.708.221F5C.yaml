@@ -4,5 +4,5 @@ test_cases:
     HIGHLANDER_EOT_V2: 16
   response: 70804621F5C38
 - expected_values:
-    HIGHLANDER_EOT_V2: 83
-  response: 70804621F5C7B
+    HIGHLANDER_EOT_V2: 85
+  response: 70804621F5C7D
