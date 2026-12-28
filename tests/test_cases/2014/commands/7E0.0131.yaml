@@ -419,3 +419,6 @@ test_cases:
     7E80441100248
     7E804410C0C5A
     7E80441447FF2
+- expected_values:
+    CLR_DIST: 55791
+  response: 7E8044131D9EF
