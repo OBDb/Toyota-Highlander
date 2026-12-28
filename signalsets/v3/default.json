@@ -1388,6 +1388,10 @@
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "DA"}, "freq": 0.25,
   "signals": [
     {"id": "HIGHLANDER_TQ_CONV_TURBINE_WHL", "path": "Tires", "fmt": { "len": 8, "max": 6, "mul": 12750, "unit": "rpm" }, "name": "Torque converter turbine wheel speed"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "B8"}, "freq": 30,
+  "signals": [
+    {"id": "HIGHLANDER_21B8_RAW", "path": "ECU", "fmt": { "len": 24, "max": 16777215, "unit": "scalar" }, "name": "Raw reply 21B8, bytes 1–3"}
   ]}
 ],
 "synthetics": [
