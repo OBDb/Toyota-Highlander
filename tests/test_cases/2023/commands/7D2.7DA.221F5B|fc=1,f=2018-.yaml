@@ -1,6 +1,9 @@
 command_id: 7D2.7DA.221F5B|fc=1,f=2018-
 test_cases:
 - expected_values:
+    HIGHLANDER_SOC: 29.41176
+  response: 7DA04621F5B4B
+- expected_values:
     HIGHLANDER_SOC: 33.33333
   response: 7DA04621F5B55
 - expected_values:
